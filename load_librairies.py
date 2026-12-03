@@ -1,4 +1,9 @@
+###################################################################################
+# Load all useful modules (see /home/gula/Desktop/python_v2/Modules/)
+###################################################################################
 
+
+#import conda
 import sys
 import os
 
@@ -30,3 +35,4 @@ from mpl_toolkits.axes_grid1.inset_locator import inset_axes
 from mpl_toolkits.mplot3d import Axes3D
 from matplotlib import gridspec
 from scipy import stats
+#from mpl_toolkits.basemap import Basemap ## To make maps
